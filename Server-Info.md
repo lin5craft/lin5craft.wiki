@@ -14,6 +14,8 @@
 
 - FarmProtect
     - 畑の上に飛び降りても作物に影響しません
+    - 耕した土ブロックは近くに水がなくても通常の土ブロックに戻らなくなります
+
 
 - HomeSpawn
     - テレポート機能。詳しくは [こちら](https://www.spigotmc.org/resources/homespawn.14108/)
