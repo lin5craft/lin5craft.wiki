@@ -6,33 +6,52 @@
 
 - 負荷グラフ: [Here](https://t8n.dev/craft_taruntarun.html)
 
+
 ## 使用中プラグイン
- 最終更新: 2019.10.21
+ 最終更新: 2019.10.22
 
-- Dynmap
-    - [Map](https://craft.taruntarun.net/)
+- **Dynmap**
+  - [Map](https://craft.taruntarun.net/)
+  - マーカー作成権限など必要であれば相談してください。
 
-- FarmProtect
+- **FarmProtect**
     - 畑の上に飛び降りても作物に影響しません
     - 耕した土ブロックは近くに水がなくても通常の土ブロックに戻らなくなります
 
+- **HomeSpawn**
+    - テレポート機能。詳しくは[こちら](https://www.spigotmc.org/resources/homespawn.14108/)
 
-- HomeSpawn
-    - テレポート機能。詳しくは [こちら](https://www.spigotmc.org/resources/homespawn.14108/)
+- **KeepChunks**
+  - 特定のチャンクを常時稼働させます。TT 等用。使用は要相談。
+  - 2019.10.21 現在海底神殿に使用中
 
-- KeepChunks
-    - 特定のチャンクを常時稼働させます。TT 等用。使用は要相談。
-    - 2019.10.21 現在海底神殿に使用中
+- **Lift**
+  - エレベーターを作成できます。詳しくは[こちら](https://www.spigotmc.org/resources/lift.4704/)
 
-- Lift
+- **LuckPerms**
+  - 権限管理のために使用中
 
+- **MobsToEggs**
+  - 動物やモブにニワトリの卵を右クリックで投げつけるとスポーンエッグを入手できます。
 
-- LuckPerms
-- MobsToEggs
-- Multiverse-Core
-- PowerMining
-- Stargate
+- **Multiverse-Core**
+  - マルチワールド構成にするために使用中
+
+- **PowerMining**
+  - 一振りで 3x3 の範囲を掘れるピッケルやシャベルを作成できます。詳しくは[こちら](https://dev.bukkit.org/projects/powermining)
+  - 権限のエラーが出た場合設定漏れの可能性が高いため相談してください。
+  - Shift を押しながら掘ると通常のピッケル/シャベルの動作をしますが鉄鉱石等の鉱物の場合一括採集が優先されます。
+
+- **Stargate**
+  - ワープゲートを作成できます。管理者のみ作成可。
+  - 移動先としてほしい場所ができた場合相談してください。
+
 
 ## その他
 
-- 右手に何も持っていない状態で Shift を押しながらチェストを右クリックするとチェスト内を整理します
+- 右手に何も持っていない状態で Shift を押しながらチェストを右クリックするとチェスト内を整理します。
+
+- 斧を持っている状態で Shift を押しながら木材を壊すと連続した同じ木材を一括採集します。
+  - _**木製の施設が一括で破壊される危険もあるためご注意ください。**_
+
+- ピッケルを持っている状態で Shift を押しながら鉄鉱石等を壊すと連続した同じ鉱石を一括採集します。
