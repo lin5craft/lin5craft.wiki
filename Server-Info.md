@@ -1,18 +1,26 @@
 # サーバー情報
 
 ## 基本
-Server Software: Spigot
-
 Minecraft Version: v1.13.2
 
 ## 使用中プラグイン
 
 - Dynmap
     - [Map](https://craft.taruntarun.net/)
+
 - FarmProtect
+    - 畑の上に飛び降りても作物に影響しません
+
 - HomeSpawn
+    - テレポート機能。詳しくは [こちら](https://www.spigotmc.org/resources/homespawn.14108/)
+
 - KeepChunks
+    - 特定のチャンクを常時稼働させます。TT 等用。使用は要相談。
+    - 2019.10.21 現在海底神殿に使用中
+
 - Lift
+
+
 - LuckPerms
 - MobsToEggs
 - Multiverse-Core
